@@ -1,3 +1,5 @@
+![PC Bottleneck Calculator](cover.jpg)
+
 ## Hi, I'm Mateen 👋
 
 I build **[PC Bottleneck Calculator](https://pc-bottleneckcalculator.net/)** — a free tool that tells you whether your CPU is holding back your GPU, and what to upgrade first.
