@@ -1,4 +1,4 @@
-![PC Bottleneck Calculator](cover.jpg)
+![PC Bottleneck Calculator](banner.svg)
 
 ## Hi, I'm Mateen 👋
 
